@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-10-20 12:09">
+<yml_catalog date="2026-12-08 12:35">
    <shop>
       <url>https://dyson.kz</url>
       <name>Продукция DYSON</name>
       <company>ТОО «АК Цент Микросистемс»</company>
       <currencies>
-         <currency id="KZT" rate="1" />
+         <currency id="KZT" rate="1"/>
       </currencies>
       <categories>
          <category id="1">Уход за волосами</category>
@@ -63,7 +63,7 @@
             <categoryId>1</categoryId>
             <url>https://dyson.kz/stajler-dyson-airwrap-id-hs08-curlycoily-patina/topaz-1511</url>
             <picture>https://dyson.kz/assets/images/products/1511/glavnaya.png</picture>
-            <price>369990</price>
+            <price>309990</price>
             <currencyId>KZT</currencyId>
             <description>Идеальные локоны одним нажатием кнопки. Персонализированная укладка с интеллектуальной адаптацией температуры, воздушного потока и времени под ваш тип волос без экстремального нагрева. В комплект входят новая конусная насадка Airwrap™ для создания более выраженных локонов и диффузор Wave+Curl для подчёркивания естественных волн и кудрей.</description>
          </offer>
